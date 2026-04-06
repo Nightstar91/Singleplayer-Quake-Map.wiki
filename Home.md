@@ -1,0 +1,1 @@
+Hello and welcome to my Wiki for my upcoming Singleplayer map for Quake 1. Here you can read about my process about making this map and see some Behind the scene screenshot. Hope you have fun reading this as much as I did making the map :)
