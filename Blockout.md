@@ -4,4 +4,4 @@ I started by blocking out the floorplan with what I had in my planning. I made a
 
 # Youtube Video of current blockout
 https://youtu.be/HTC5LV-1zSM
-[!(https://img.youtube.com/vi/HTC5LV-1zSM/0.jpg)]
+[(https://img.youtube.com/vi/HTC5LV-1zSM/0.jpg)]
